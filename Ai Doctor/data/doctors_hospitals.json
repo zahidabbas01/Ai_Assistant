@@ -1,0 +1,170 @@
+{
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "City Hospital",
+      "location": "Downtown",
+      "specialties": ["General Medicine", "Emergency", "Cardiology", "Pulmonology"],
+      "rating": 4.5,
+      "distance_km": 2.5,
+      "available_slots": 15
+    },
+    {
+      "id": 2,
+      "name": "DHQ Hospital",
+      "location": "Westside",
+      "specialties": ["Internal Medicine", "Infectious Diseases", "Neurology"],
+      "rating": 4.7,
+      "distance_km": 5.0,
+      "available_slots": 10
+    },
+    {
+      "id": 3,
+      "name": "PHQ Hospital",
+      "location": "Eastside",
+      "specialties": ["Family Medicine", "Pediatrics", "General Practice"],
+      "rating": 4.2,
+      "distance_km": 3.2,
+      "available_slots": 20
+    },
+    {
+      "id": 4,
+      "name": "Advanced Care Hospital",
+      "location": "Northside",
+      "specialties": ["Pulmonology", "Critical Care", "Gastroenterology"],
+      "rating": 4.8,
+      "distance_km": 7.5,
+      "available_slots": 8
+    },
+    {
+      "id": 5,
+      "name": "Community Health Center",
+      "location": "Southside",
+      "specialties": ["General Medicine", "Preventive Care", "Urgent Care"],
+      "rating": 4.0,
+      "distance_km": 4.0,
+      "available_slots": 25
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Fida Ali",
+      "specialty": "General Medicine",
+      "hospital_id": 1,
+      "experience_years": 15,
+      "rating": 4.6,
+      "available_days": ["Monday", "Wednesday", "Friday"],
+      "consultation_fee": 100
+    },
+    {
+      "id": 2,
+      "name": "Dr. Shabbar",
+      "specialty": "Infectious Diseases",
+      "hospital_id": 2,
+      "experience_years": 20,
+      "rating": 4.8,
+      "available_days": ["Tuesday", "Thursday", "Saturday"],
+      "consultation_fee": 150
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Rodriguez",
+      "specialty": "Pulmonology",
+      "hospital_id": 4,
+      "experience_years": 12,
+      "rating": 4.7,
+      "available_days": ["Monday", "Tuesday", "Thursday"],
+      "consultation_fee": 120
+    },
+    {
+      "id": 4,
+      "name": "Dr. James Wilson",
+      "specialty": "Family Medicine",
+      "hospital_id": 3,
+      "experience_years": 10,
+      "rating": 4.4,
+      "available_days": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "consultation_fee": 80
+    },
+    {
+      "id": 5,
+      "name": "Dr. Priya Patel",
+      "specialty": "Internal Medicine",
+      "hospital_id": 2,
+      "experience_years": 18,
+      "rating": 4.9,
+      "available_days": ["Tuesday", "Wednesday", "Friday"],
+      "consultation_fee": 130
+    },
+    {
+      "id": 6,
+      "name": "Dr. Robert Brown",
+      "specialty": "Cardiology",
+      "hospital_id": 1,
+      "experience_years": 22,
+      "rating": 4.8,
+      "available_days": ["Monday", "Thursday", "Friday"],
+      "consultation_fee": 180
+    },
+    {
+      "id": 7,
+      "name": "Dr. Lisa Anderson",
+      "specialty": "Neurology",
+      "hospital_id": 2,
+      "experience_years": 14,
+      "rating": 4.6,
+      "available_days": ["Tuesday", "Thursday", "Saturday"],
+      "consultation_fee": 160
+    },
+    {
+      "id": 8,
+      "name": "Dr. David Kim",
+      "specialty": "Gastroenterology",
+      "hospital_id": 4,
+      "experience_years": 16,
+      "rating": 4.7,
+      "available_days": ["Monday", "Wednesday", "Friday"],
+      "consultation_fee": 140
+    },
+    {
+      "id": 9,
+      "name": "Dr. Maria Garcia",
+      "specialty": "General Practice",
+      "hospital_id": 5,
+      "experience_years": 8,
+      "rating": 4.3,
+      "available_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "consultation_fee": 70
+    },
+    {
+      "id": 10,
+      "name": "Dr. Thomas Lee",
+      "specialty": "Emergency Medicine",
+      "hospital_id": 1,
+      "experience_years": 11,
+      "rating": 4.5,
+      "available_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "consultation_fee": 200
+    }
+  ],
+  "specialty_mapping": {
+    "Common Cold": ["General Medicine", "Family Medicine", "General Practice"],
+    "Flu": ["General Medicine", "Internal Medicine", "Infectious Diseases"],
+    "COVID-19": ["Infectious Diseases", "Pulmonology", "Internal Medicine"],
+    "Pneumonia": ["Pulmonology", "Internal Medicine", "Critical Care"],
+    "Bronchitis": ["Pulmonology", "General Medicine"],
+    "Migraine": ["Neurology", "General Medicine"],
+    "Gastroenteritis": ["Gastroenterology", "General Medicine"],
+    "Allergic Rhinitis": ["General Medicine", "Family Medicine"],
+    "Sinusitis": ["General Medicine", "Family Medicine"],
+    "Strep Throat": ["General Medicine", "Family Medicine"],
+    "Malaria": ["Infectious Diseases", "Internal Medicine"],
+    "Dengue Fever": ["Infectious Diseases", "Internal Medicine"],
+    "Typhoid": ["Infectious Diseases", "Internal Medicine"],
+    "Asthma": ["Pulmonology", "General Medicine"],
+    "Tuberculosis": ["Pulmonology", "Infectious Diseases"],
+    "Hypertension": ["Cardiology", "Internal Medicine"],
+    "Diabetes": ["Internal Medicine", "General Medicine"]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "diseases": {
+    "Common Cold": {
+      "symptoms": {
+        "cough": 0.8,
+        "fatigue": 0.6,
+        "headache": 0.5,
+        "sore_throat": 0.7,
+        "runny_nose": 0.9
+      },
+      "severity": "mild",
+      "description": "A viral infection of the upper respiratory tract",
+      "common_causes": ["Rhinovirus", "Coronavirus (non-COVID)"],
+      "duration": "7-10 days"
+    },
+    "Flu": {
+      "symptoms": {
+        "fever": 0.9,
+        "cough": 0.8,
+        "fatigue": 0.9,
+        "headache": 0.7,
+        "sore_throat": 0.6,
+        "body_ache": 0.8,
+        "muscle_pain": 0.8,
+        "chills": 0.7,
+        "sweating": 0.6
+      },
+      "severity": "moderate",
+      "description": "Influenza - a viral infection affecting the respiratory system",
+      "common_causes": ["Influenza A", "Influenza B"],
+      "duration": "1-2 weeks"
+    },
+    "COVID-19": {
+      "symptoms": {
+        "fever": 0.85,
+        "cough": 0.8,
+        "fatigue": 0.7,
+        "sore_throat": 0.5,
+        "body_ache": 0.6,
+        "shortness_of_breath": 0.7,
+        "diarrhea": 0.3,
+        "loss_of_taste": 0.6,
+        "loss_of_smell": 0.6,
+        "muscle_pain": 0.5,
+        "chills": 0.4
+      },
+      "severity": "moderate to severe",
+      "description": "Coronavirus disease caused by SARS-CoV-2",
+      "common_causes": ["SARS-CoV-2"],
+      "duration": "2-4 weeks"
+    },
+    "Pneumonia": {
+      "symptoms": {
+        "fever": 0.9,
+        "cough": 0.9,
+        "fatigue": 0.8,
+        "body_ache": 0.6,
+        "shortness_of_breath": 0.8,
+        "chest_pain": 0.7,
+        "chills": 0.7
+      },
+      "severity": "severe",
+      "description": "Infection that inflames air sacs in lungs",
+      "common_causes": ["Bacteria", "Viruses", "Fungi"],
+      "duration": "2-3 weeks"
+    },
+    "Bronchitis": {
+      "symptoms": {
+        "cough": 0.95,
+        "fatigue": 0.6,
+        "sore_throat": 0.5,
+        "shortness_of_breath": 0.6,
+        "chest_pain": 0.5
+      },
+      "severity": "mild to moderate",
+      "description": "Inflammation of the bronchial tubes",
+      "common_causes": ["Viruses", "Bacteria", "Irritants"],
+      "duration": "1-3 weeks"
+    },
+    "Migraine": {
+      "symptoms": {
+        "headache": 0.95,
+        "fatigue": 0.6,
+        "nausea": 0.7,
+        "vomiting": 0.5,
+        "dizziness": 0.6
+      },
+      "severity": "moderate to severe",
+      "description": "Severe recurring headache with throbbing pain",
+      "common_causes": ["Genetic factors", "Triggers", "Hormonal changes"],
+      "duration": "4-72 hours"
+    },
+    "Gastroenteritis": {
+      "symptoms": {
+        "fatigue": 0.6,
+        "body_ache": 0.5,
+        "nausea": 0.9,
+        "vomiting": 0.8,
+        "diarrhea": 0.95
+      },
+      "severity": "mild to moderate",
+      "description": "Inflammation of the digestive tract",
+      "common_causes": ["Viruses", "Bacteria", "Parasites"],
+      "duration": "1-3 days"
+    },
+    "Allergic Rhinitis": {
+      "symptoms": {
+        "fatigue": 0.4,
+        "runny_nose": 0.9,
+        "headache": 0.3
+      },
+      "severity": "mild",
+      "description": "Allergic reaction causing nasal inflammation",
+      "common_causes": ["Pollen", "Dust mites", "Pet dander"],
+      "duration": "Varies (seasonal or perennial)"
+    },
+    "Sinusitis": {
+      "symptoms": {
+        "fatigue": 0.5,
+        "headache": 0.8,
+        "runny_nose": 0.7
+      },
+      "severity": "mild to moderate",
+      "description": "Inflammation of the sinuses",
+      "common_causes": ["Viruses", "Bacteria", "Allergies"],
+      "duration": "1-4 weeks"
+    },
+    "Strep Throat": {
+      "symptoms": {
+        "fever": 0.8,
+        "fatigue": 0.6,
+        "headache": 0.6,
+        "sore_throat": 0.95,
+        "body_ache": 0.5,
+        "chills": 0.5
+      },
+      "severity": "moderate",
+      "description": "Bacterial infection of the throat",
+      "common_causes": ["Streptococcus bacteria"],
+      "duration": "3-7 days with treatment"
+    },
+    "Malaria": {
+      "symptoms": {
+        "fever": 0.95,
+        "fatigue": 0.9,
+        "headache": 0.8,
+        "body_ache": 0.8,
+        "nausea": 0.6,
+        "vomiting": 0.5,
+        "joint_pain": 0.6,
+        "muscle_pain": 0.7,
+        "chills": 0.9,
+        "sweating": 0.8
+      },
+      "severity": "severe",
+      "description": "Parasitic disease transmitted by mosquitoes",
+      "common_causes": ["Plasmodium parasites"],
+      "duration": "Varies, requires treatment"
+    },
+    "Dengue Fever": {
+      "symptoms": {
+        "fever": 0.95,
+        "fatigue": 0.8,
+        "headache": 0.9,
+        "body_ache": 0.9,
+        "nausea": 0.6,
+        "vomiting": 0.5,
+        "rash": 0.5,
+        "joint_pain": 0.8,
+        "muscle_pain": 0.8,
+        "chills": 0.6
+      },
+      "severity": "moderate to severe",
+      "description": "Mosquito-borne viral infection",
+      "common_causes": ["Dengue virus"],
+      "duration": "1-2 weeks"
+    },
+    "Typhoid": {
+      "symptoms": {
+        "fever": 0.95,
+        "fatigue": 0.8,
+        "headache": 0.7,
+        "body_ache": 0.7,
+        "nausea": 0.6,
+        "diarrhea": 0.5,
+        "rash": 0.3,
+        "chills": 0.6,
+        "sweating": 0.7,
+        "dizziness": 0.5
+      },
+      "severity": "severe",
+      "description": "Bacterial infection from contaminated food/water",
+      "common_causes": ["Salmonella typhi"],
+      "duration": "3-4 weeks with treatment"
+    },
+    "Asthma": {
+      "symptoms": {
+        "cough": 0.7,
+        "shortness_of_breath": 0.9,
+        "chest_pain": 0.6
+      },
+      "severity": "mild to severe",
+      "description": "Chronic respiratory condition with airway inflammation",
+      "common_causes": ["Allergens", "Exercise", "Cold air"],
+      "duration": "Chronic condition"
+    },
+    "Tuberculosis": {
+      "symptoms": {
+        "fever": 0.8,
+        "cough": 0.9,
+        "fatigue": 0.9,
+        "body_ache": 0.6,
+        "shortness_of_breath": 0.7,
+        "chest_pain": 0.6,
+        "chills": 0.6,
+        "sweating": 0.7
+      },
+      "severity": "severe",
+      "description": "Bacterial infection primarily affecting the lungs",
+      "common_causes": ["Mycobacterium tuberculosis"],
+      "duration": "6+ months treatment required"
+    }
+  },
+  "symptoms_list": [
+    "fever",
+    "cough",
+    "fatigue",
+    "headache",
+    "sore_throat",
+    "runny_nose",
+    "body_ache",
+    "shortness_of_breath",
+    "chest_pain",
+    "nausea",
+    "vomiting",
+    "diarrhea",
+    "loss_of_taste",
+    "loss_of_smell",
+    "rash",
+    "joint_pain",
+    "muscle_pain",
+    "chills",
+    "sweating",
+    "dizziness"
+  ]
+}

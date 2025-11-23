@@ -1,0 +1,3254 @@
+[
+  {
+    "timestamp": "2025-11-14T20:58:03.618444",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-14T21:11:43.384386",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-14T21:16:35.052443",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T21:36:38.665505",
+    "user_id": "494c7dc1916e67fd",
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-15T21:38:21.037094",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T21:40:05.880602",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:32:26.021984",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-15T22:32:45.186519",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-15T22:32:52.406963",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-15T22:33:00.211053",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-15T22:33:13.766026",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:33:27.324704",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:33:32.762641",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:33:34.017948",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:33:53.213955",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:34:09.131219",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:50:07.407719",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-16T21:57:09.803818",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-18T11:09:47.438587",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-18T11:21:20.762329",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-18T13:37:11.827145",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:37:17.949770",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:00.671730",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:07.163152",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:09.016787",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:09.927536",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:10.577161",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:11.267666",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:11.878364",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:47:12.433543",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:49:21.059231",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T13:54:18.164870",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:09.330958",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:23.384549",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:25.320995",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:26.694719",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:27.717384",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-18T14:02:28.757328",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-19T13:44:32.330165",
+    "user_id": null,
+    "symptoms": [],
+    "predictions": [],
+    "recommendations": {}
+  },
+  {
+    "timestamp": "2025-11-19T13:45:16.146035",
+    "user_id": null,
+    "symptoms": [
+      "headache"
+    ],
+    "predictions": [
+      {
+        "disease": "Sinusitis",
+        "probability": 0.4281681653908873,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.09633783721294954,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Migraine",
+        "probability": 0.06309846647865705,
+        "severity": "moderate to severe",
+        "description": "Severe recurring headache with throbbing pain",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.007116368399848536,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.002496971368367911,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Sinusitis",
+      "confidence": 0.4281681653908873,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:48:30.410913",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:51:20.154418",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:51:31.368269",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:51:45.602419",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:52:19.844547",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:52:40.036719",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:53:50.988315",
+    "user_id": null,
+    "symptoms": [
+      "vomiting"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.2620447995728269,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.1247832378918224,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Migraine",
+        "probability": 0.07355643496781118,
+        "severity": "moderate to severe",
+        "description": "Severe recurring headache with throbbing pain",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Gastroenteritis",
+        "probability": 0.07005374758839157,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the digestive tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.049913295156728966,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.2620447995728269,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:58:55.931077",
+    "user_id": null,
+    "symptoms": [
+      "fever",
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.22351904442715229,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.14864016454405618,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Pneumonia",
+        "probability": 0.07221956050410813,
+        "severity": "severe",
+        "description": "Infection that inflames air sacs in lungs",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "COVID-19",
+        "probability": 0.04376849766795226,
+        "severity": "moderate to severe",
+        "description": "Coronavirus disease caused by SARS-CoV-2",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.042350976838828845,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.22351904442715229,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T20:23:38.604304",
+    "user_id": null,
+    "symptoms": [
+      "fever",
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.22351904442715229,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.14864016454405618,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Pneumonia",
+        "probability": 0.07221956050410813,
+        "severity": "severe",
+        "description": "Infection that inflames air sacs in lungs",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "COVID-19",
+        "probability": 0.04376849766795226,
+        "severity": "moderate to severe",
+        "description": "Coronavirus disease caused by SARS-CoV-2",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.042350976838828845,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.22351904442715229,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-19T20:24:09.371330",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:18:48.255131",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:21:04.763597",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:21:13.473231",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:27:05.007581",
+    "user_id": null,
+    "symptoms": [
+      "fever",
+      "cough",
+      "fatigue"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.17804240832757987,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Pneumonia",
+        "probability": 0.15340252267648327,
+        "severity": "severe",
+        "description": "Infection that inflames air sacs in lungs",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Tuberculosis",
+        "probability": 0.12918107172756488,
+        "severity": "severe",
+        "description": "Bacterial infection primarily affecting the lungs",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "COVID-19",
+        "probability": 0.054232059112632465,
+        "severity": "moderate to severe",
+        "description": "Coronavirus disease caused by SARS-CoV-2",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.03373435105154144,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.17804240832757987,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:37:41.659480",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:31:44.831823",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:31:50.562348",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:32:19.487008",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:33:55.151888",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:35:42.965424",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:43:12.437385",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T17:00:21.558481",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T17:00:31.919050",
+    "user_id": null,
+    "symptoms": [
+      "fever"
+    ],
+    "predictions": [
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.24825429337531968,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Strep Throat",
+        "probability": 0.13972013169784536,
+        "severity": "moderate",
+        "description": "Bacterial infection of the throat",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.11821633017872374,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.0472865320714895,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Bronchitis",
+        "probability": 0.008732508231115335,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Allergic Rhinitis",
+      "confidence": 0.24825429337531968,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Maintain healthy diet",
+        "Regular exercise",
+        "Adequate sleep (7-9 hours)",
+        "Stress management",
+        "Regular health check-ups"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  },
+  {
+    "timestamp": "2025-11-23T17:00:49.323289",
+    "user_id": null,
+    "symptoms": [
+      "cough"
+    ],
+    "predictions": [
+      {
+        "disease": "Bronchitis",
+        "probability": 0.3033056385442577,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the bronchial tubes",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Asthma",
+        "probability": 0.20169824963193134,
+        "severity": "mild to severe",
+        "description": "Chronic respiratory condition with airway inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Common Cold",
+        "probability": 0.057468436776806714,
+        "severity": "mild",
+        "description": "A viral infection of the upper respiratory tract",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Allergic Rhinitis",
+        "probability": 0.02388531903536028,
+        "severity": "mild",
+        "description": "Allergic reaction causing nasal inflammation",
+        "methods": [
+          "Bayesian"
+        ]
+      },
+      {
+        "disease": "Sinusitis",
+        "probability": 0.011373961445409662,
+        "severity": "mild to moderate",
+        "description": "Inflammation of the sinuses",
+        "methods": [
+          "Bayesian"
+        ]
+      }
+    ],
+    "recommendations": {
+      "disease": "Bronchitis",
+      "confidence": 0.3033056385442577,
+      "urgency": "MODERATE",
+      "action": "Schedule doctor appointment within 1-3 days",
+      "immediate_steps": [
+        "\ud83d\udcde Schedule doctor appointment within 1-3 days",
+        "Rest and avoid strenuous activities",
+        "Stay well hydrated",
+        "Monitor temperature and symptoms",
+        "Take appropriate OTC medications"
+      ],
+      "treatment": {},
+      "lifestyle": [
+        "Avoid smoking and secondhand smoke",
+        "Stay hydrated",
+        "Use humidifier",
+        "Get adequate rest",
+        "Avoid allergens and irritants"
+      ],
+      "monitoring": [],
+      "when_to_seek_help": []
+    }
+  }
+]

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Healthcare Assistant</title>
+    <link rel="stylesheet" href="/img/briefcase_first_aid_icon_131303.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="/templates/index.html">
+                <i class="fas fa-heartbeat me-2"></i>
+                AI Healthcare Assistant
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#diagnosis" onclick="showSection('diagnosis')">
+                            <i class="fas fa-stethoscope"></i> Diagnosis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#appointments" onclick="showSection('appointments')">
+                            <i class="fas fa-calendar-check"></i> Appointments
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#learn" onclick="showSection('learn')">
+                            <i class="fas fa-brain"></i> Learn
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#info" onclick="showSection('info')">
+                            <i class="fas fa-info-circle"></i> Info
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container mt-4">
+        <!-- Welcome Section -->
+        <div id="welcome" class="section active">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="welcome-card">
+                        <h1 class="display-4 mb-4">
+                            <i class="fas fa-robot text-primary me-3"></i>
+                            AI Healthcare Assistant
+                        </h1>
+                        <p class="lead mb-4">
+                            Advanced AI-powered healthcare assistant using multiple artificial intelligence techniques
+                            to help analyze symptoms and provide recommendations.
+                        </p>
+
+                        <!-- Ethics Notice -->
+                        <div class="alert alert-warning mb-4">
+                            <h5><i class="fas fa-exclamation-triangle"></i> Important Notice</h5>
+                            <p class="mb-0">
+                                This AI system provides informational guidance only and should NOT replace
+                                professional medical advice. Always consult qualified healthcare professionals.
+                            </p>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg me-3" onclick="initializeSession()">
+                            <i class="fas fa-play"></i> Start Diagnosis
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg" onclick="showSection('info')">
+                         Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Diagnosis Section -->
+        <div id="diagnosis" class="section">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-stethoscope"></i> Symptom Analysis</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="symptomsInput" class="form-label">
+                                    Describe your symptoms in natural language:
+                                </label>
+                                <div class="input-group">
+                                    <textarea
+                                        class="form-control"
+                                        id="symptomsInput"
+                                        rows="3"
+                                        placeholder="Example: I have fever, cough, and feeling very tired..."
+                                    ></textarea>
+                                    <button class="btn btn-outline-secondary" type="button" id="voiceBtn" onclick="startVoiceInput()" title="Speak your symptoms">
+                                        <i class="fas fa-microphone"></i>
+                                    </button>
+                                </div>
+                                <small class="form-text text-muted">
+                                    You can type your symptoms or click the microphone to speak them.
+                                </small>
+                            </div>
+
+                            <!-- Image Upload Section -->
+                            <div class="mb-3">
+                                <label for="medicalReport" class="form-label">
+                                    <i class="fas fa-file-medical"></i> Upload Medical Report (Optional):
+                                </label>
+                                <div class="input-group">
+                                    <input
+                                        type="file"
+                                        class="form-control"
+                                        id="medicalReport"
+                                        accept="image/*,.pdf"
+                                        onchange="handleFileSelect(event)"
+                                    >
+                                    <button class="btn btn-outline-secondary" type="button" onclick="document.getElementById('medicalReport').click()">
+                                        <i class="fas fa-upload"></i> Choose File
+                                    </button>
+                                </div>
+                                <small class="form-text text-muted">
+                                    Upload medical reports, lab results, or prescription images for analysis.
+                                </small>
+                                <div id="imagePreview" class="mt-2" style="display: none;">
+                                    <img id="previewImg" class="img-fluid rounded" style="max-height: 200px;" alt="Medical report preview">
+                                    <div id="processingStatus" class="mt-2 text-info" style="display: none;">
+                                        <i class="fas fa-spinner fa-spin"></i> Processing image...
+                                    </div>
+                                </div>
+                            </div>
+        <button class="btn btn-primary" onclick="runDiagnosis()" id="diagnoseBtn">
+            <i class="fas fa-search"></i> Analyze Symptoms
+        </button>
+        <button class="btn btn-success" id="downloadReportBtn" type="button" style="margin-left: 10px;">
+            <i class="fas fa-file-pdf"></i> Download PDF Report
+        </button>
+        <button class="btn btn-info" id="downloadDocReportBtn" type="button" style="margin-left: 10px; color: white;">
+            <i class="fas fa-file-word"></i> Download DOC Report
+        </button>
+                        </div>
+                    </div>
+
+                    <!-- Results -->
+                    <div id="results" class="mt-4" style="display: none;">
+                        <div class="card">
+                            <div class="card-header">
+                                <h4><i class="fas fa-chart-line"></i> Analysis Results</h4>
+                            </div>
+                            <div class="card-body">
+                                <div id="resultsContent"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Appointments Section -->
+        <div id="appointments" class="section">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-calendar-check"></i> Appointment Scheduling</h3>
+                        </div>
+                        <div class="card-body">
+                            <div id="doctorsList"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Learn Section -->
+        <div id="learn" class="section">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-brain"></i> Teach the AI</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Help improve the AI by providing confirmed diagnoses:</p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label class="form-label">Symptoms (comma-separated):</label>
+                                        <input type="text" class="form-control" id="learnSymptoms"
+                                               placeholder="fever, cough, fatigue">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label class="form-label">Confirmed Disease:</label>
+                                        <input type="text" class="form-control" id="learnDisease"
+                                               placeholder="Common Cold">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn btn-success" onclick="learnFromCase()">
+                                <i class="fas fa-graduation-cap"></i> Teach AI
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Section -->
+        <div id="info" class="section">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-info-circle"></i> About This AI System</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5>AI Techniques Used:</h5>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">
+                                            <i class="fas fa-robot text-primary"></i>
+                                            <strong>Natural Language Processing</strong><br>
+                                            Understands and extracts symptoms from natural language
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-brain text-success"></i>
+                                            <strong>Bayesian Reasoning</strong><br>
+                                            Probabilistic inference for disease prediction
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-chart-line text-info"></i>
+                                            <strong>Machine Learning</strong><br>
+                                            Decision Trees and k-NN for pattern recognition
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-cogs text-warning"></i>
+                                            <strong>Rule-Based Systems</strong><br>
+                                            Expert rules for medical recommendations
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-route text-danger"></i>
+                                            <strong>Planning Algorithms</strong><br>
+                                            Optimal appointment scheduling
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5>Features:</h5>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">
+                                            <i class="fas fa-shield-alt text-primary"></i>
+                                            <strong>Privacy Protection</strong><br>
+                                            Data anonymization and encryption
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-balance-scale text-success"></i>
+                                            <strong>AI Ethics</strong><br>
+                                            Transparent decision-making
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-graduation-cap text-info"></i>
+                                            <strong>Continuous Learning</strong><br>
+                                            Improves from confirmed cases
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-clock text-warning"></i>
+                                            <strong>Real-time Analysis</strong><br>
+                                            Instant symptom analysis
+                                        </li>
+                                        <li class="list-group-item">
+                                            <i class="fas fa-user-md text-danger"></i>
+                                            <strong>Doctor Recommendations</strong><br>
+                                            Optimal healthcare provider matching
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <div class="alert alert-info">
+                                <h6><i class="fas fa-exclamation-circle"></i> Educational Purpose</h6>
+                                <p class="mb-0">
+                                    This system demonstrates advanced AI concepts in healthcare.
+                                    It is designed for educational purposes and should not be used
+                                    as a substitute for professional medical advice, diagnosis, or treatment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light mt-5 py-4">
+        <div class="container text-center">
+            <p class="mb-0">
+                <i class="fas fa-heartbeat text-danger me-2"></i>
+                AI Healthcare Assistant 
+            </p>
+            <small class="text-muted">
+                Always consult qualified healthcare professionals for medical decisions
+            </small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
